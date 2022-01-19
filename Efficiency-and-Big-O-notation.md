@@ -50,4 +50,4 @@ An algorithm also has a best case, average case, and worst-case scenario. For ex
             else:
                 print(n)
 ```
-The worst-case for the function above is O(n<sup>2</sup>). But if the input does not include numbers higher than 100, the best-case scenario will be executed: O(n)
+The worst-case for the function above is O(n). But if the input length is lower than 10, the worst-case scenario will be executed: O(n<sup>2</sup>)
