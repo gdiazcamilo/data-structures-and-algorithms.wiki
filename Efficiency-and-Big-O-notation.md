@@ -10,6 +10,7 @@ Time and space (memory) are often competing. Most of the time you need to sacrif
 
 The letter `n` is usually used to represent the size of the input of a function.
 Examples:
+
 O(1)
 ```python
     def func():
