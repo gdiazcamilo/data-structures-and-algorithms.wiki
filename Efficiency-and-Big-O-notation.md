@@ -35,8 +35,8 @@ O(n<sup>2</sup>)
 ```python
     def func(nums):
         for n in nums:
-            for x in range(5):
-                 print(n*x)
+            for x in n:
+                 print(f'n==x -> {n==x}')
 ```
 
 An algorithm also has a best case, average case, and worst-case scenario. For example:
@@ -44,9 +44,9 @@ An algorithm also has a best case, average case, and worst-case scenario. For ex
 ```python
     def func(nums):
         for n in nums:
-            if n > 100:
-                for x in range(5):
-                     print(n*x)
+            if len(n) < 10:
+                for x in n:
+                    print(f'n==x -> {n==x}')
             else:
                 print(n)
 ```
