@@ -6,7 +6,7 @@ It looks something like "_O(mathematical expression)_", examples:
 * O(nm)
 
 We can measure time efficiency and space efficiency. The most common is time efficiency.
-Time and space (memory) are often competing. Most of the time you need to sacrifice space (use more memory) to save time (process faster) or take more time processing to save space.
+Time and space (memory) are often competing. Most of the time you need to sacrifice space (use more memory) to save time (process faster) or take a longer processing time to save space.
 
 The letter `n` is usually used to represent the size of the input of a function.
 Examples:
