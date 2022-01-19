@@ -24,4 +24,4 @@ Time complexity by data structure and operation
 For python: https://wiki.python.org/moin/TimeComplexity
 For C#: http://c-sharp-snippets.blogspot.com/2010/03/runtime-complexity-of-net-generic.html
 
-<sup>1</sup> This the amortized worst case. Something I don't understand well enough to explain, but it means something like the growth operation doesn't happen always, so most of the operations are O(1).
+<sup>1: This is the amortized worst case. Something I don't understand well enough to explain, but it means something like the growth operation doesn't happen always, so most of the operations are O(1).</sup>
