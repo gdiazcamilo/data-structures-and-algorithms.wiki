@@ -1,0 +1,3 @@
+Stacks are another list-based data structure. Stacks are useful when the order of the elements matters. Especially if you need to access the last element that was inserted into the stack first. This is why Stacks are known as LIFO (Last In, First Out) structures. In a Stack, you can't access an element from the middle or the end directly, you need to access first the elements on top until you find what you want. 
+
+An analogy is like putting objects in a big box. You can't access the objects at the bottom until you take out the ones at the top. An stack or books could be another example.
