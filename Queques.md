@@ -1,4 +1,4 @@
-Queues are similar to Stacks but with one important difference: elements added first, comes out first. Just like a real queue (or line) in the bank. Queues are known as FIFO (First In, First Out) 
+Queues are similar to Stacks but with one important difference: elements added first, comes out first. Just like a real queue (or line) in the bank. Queues are known as a FIFO data structure (First In, First Out) 
 
 ## Operations
 ### Enqueue 
