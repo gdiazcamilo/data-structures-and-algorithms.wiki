@@ -34,24 +34,24 @@ Looking at the above table we can see the number of loops increases by 1 every t
 
 What is the number that we need to raise 2 to have N (N = number of iterations)? Well, a logarithm can help with that.
 
-What is the number I need to raise 2 to have 1 loop?
-What is the number I need to raise 2 to have 2 loops?
-What is the number I need to raise 2 to have 3 loops?
-What is the number I need to raise 2 to have 4 loops?
-What is the number I need to raise 2 to have 5 loops?
+What is the number I need to raise 2 to have 1 loop?  
+What is the number I need to raise 2 to have 2 loops?  
+What is the number I need to raise 2 to have 3 loops?  
+What is the number I need to raise 2 to have 4 loops?  
+What is the number I need to raise 2 to have 5 loops?  
 and so on...
 
-A logarithm answers exactly that question.
-Log<sub>2</sub>(1) = N -> We read this as: The number I need raise 2 to get 1 is ?
-Log<sub>2</sub>(2) = N -> We read this as: The number I need raise 2 to get 2 is ?
-Log<sub>2</sub>(3) = N -> We read this as: The number I need raise 2 to get 3 is ?
-Log<sub>2</sub>(4) = M -> We read this as: The number I need raise 2 to get 4 is ?
+A logarithm answers exactly that question.  
+Log<sub>2</sub>(1) = N -> We read this as: The number I need raise 2 to get 1 is ?  
+Log<sub>2</sub>(2) = N -> We read this as: The number I need raise 2 to get 2 is ?  
+Log<sub>2</sub>(3) = N -> We read this as: The number I need raise 2 to get 3 is ?  
+Log<sub>2</sub>(4) = M -> We read this as: The number I need raise 2 to get 4 is ?  
 
-We calculate that and we have our answer.
-Log<sub>2</sub>(1) = 0
-Log<sub>2</sub>(2) = 1
-Log<sub>2</sub>(3) = 1.59
-Log<sub>2</sub>(4) = 2
-Log<sub>2</sub>(4) = 2.32
+We calculate that and we have our answer.  
+Log<sub>2</sub>(1) = 0  
+Log<sub>2</sub>(2) = 1  
+Log<sub>2</sub>(3) = 1.59  
+Log<sub>2</sub>(4) = 2  
+Log<sub>2</sub>(4) = 2.32  
 
 It's a little bit more clear, but still not enough.
