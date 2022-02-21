@@ -34,3 +34,5 @@ Then we would have a map like this:
  0: [5]
 }
 ```
+
+The use of hash and maps allow making algorithms more efficient because they allow reducing near to O(1) the time complexity of the lookup of any value. By calculating the hash value and using it as an index in an array.
