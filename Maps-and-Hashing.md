@@ -15,9 +15,9 @@ Hashing is the process to create keys for values that we want to save.
 Does hashing always have to produce an integer? Why? To use it as an array index?
 
 If the hashing for two different values produces the same key we have a collision.
-Collisions can be handled by changing the hash function (rehash) to the key produced is different or by using buckets.
+Collisions can be handled by changing the hash function (rehash) so the key produced is different or by using buckets.
 When using Buckets we are going to store a list of values for each key. 
-If for example or hashing function is to use the remaining of the division by 5:
+If for example, our hashing function is to use the remaining of the division by 5:
 
 
 | Input | Hash   | Key   |
