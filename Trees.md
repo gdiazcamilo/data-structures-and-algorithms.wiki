@@ -14,7 +14,6 @@ A set of trees is called a forest.
 Trees and nodes have level, depth, and height.
 A node could be a leaf.
 
-Searching, deleting, and inserting a node are O(N) operations.
 
 ## Tree traversal
 This means iterating the nodes in a Tree.
