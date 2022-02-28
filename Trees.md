@@ -33,8 +33,8 @@ Check-off the node after check-ff all of their children (both left and right)
 
 ## Binary Search Trees
 BST is an ordered Binary Tree.
-The nodes to the left of a specific node are smaller than the previous node.
-The nodes to the right of a specific node are greater than the previous node.
+The children to the left of a parent are lower than the parent.
+The children to the right of a parent are higher than the parent.
 
 Searching, deleting, and inserting in a _balanced_ Binary Search Tree is Log(N) time complexity.
 If the tree is unbalanced these operations are the same as in a normal tree: O(N).
