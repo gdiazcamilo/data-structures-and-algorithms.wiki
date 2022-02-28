@@ -14,7 +14,6 @@ A set of trees is called a forest.
 Trees and nodes have level, depth, and height.
 A node could be a leaf.
 
-A binary tree is a tree in which each node can only have 2 elements maximum.
 Searching, deleting, and inserting a node are O(N) operations.
 
 ## Tree traversal
@@ -33,6 +32,8 @@ Check-off the node after check-ff all of their children (both left and right)
 
 ## Binary Search Trees
 BST is an ordered Binary Tree.
+A binary tree is a tree in which each node can only have 2 elements maximum.
+
 The children to the left of a parent are lower than the parent.
 The children to the right of a parent are higher than the parent.
 
