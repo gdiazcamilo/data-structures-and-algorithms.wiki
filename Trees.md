@@ -47,8 +47,15 @@ The characteristic of a heap is that always the children of a parent will be hig
 In a max heap: the root is the higher element.
 In a min-heap: the root is the minimum element.
 
-When inserting an element in a heap, we look for an empty spot, then we Heapify. This means reordering, thus comparing the newly inserted node with the parent node and swapping it if necessary. In a max heap, we'll swap it if the new node is higher than the parent node and vice-versa for min-heap.
-Insert is log(N) time complexity since we don't need to go through each node, only find the appropriate level.
+Searching is O(N)
+
+## Binary Heap
+A binary heap is a more specific type of Head, where a node can have a maximum of 2 children.
+Binary heap must be balanced by definition, meaning each node must have two children, except for the last level.
+Elements must be added from left to right.
+
+When inserting an element in a binary heap, we look for an empty spot, then we Heapify. This means reordering, thus comparing the newly inserted node with the parent node and swapping it if necessary. In a max heap, we'll swap it if the new node is higher than the parent node and vice-versa for min-heap.
+Insert is O(log(N)) time complexity since we don't need to go through each node, only find the appropriate level.
 
 
 
