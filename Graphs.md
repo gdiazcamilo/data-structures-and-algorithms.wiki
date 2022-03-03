@@ -16,6 +16,7 @@ Strongly: when you can go from each node to any other node (practically a strong
 ![](https://www.log2base2.com/images/ds/digraph.png)
 
 ### Edge list
+
 Each edge is represented as a list or tuple with 2 connecting nodes.
 ```
 [[0,1], [0, 2], [0, 3], [1,3], [1, 4], [2, 3], [3, 4]]
@@ -41,3 +42,14 @@ Each row (aka node) represents the connection with another column (aka node) by 
  3       | 0 | 0 | 0 | 0 | 1 
  4       | 0 | 0 | 0 | 0 | 0 
 ```
+
+
+## Traversal
+
+### Breadth-First 
+Travel from one node to any of the order nodes (or edges) and so, on. When one reaches a node that can not go to other nodes, then we go back to the previous node and choose the next node.
+Breadth-first can be implemented recursively or with a stack.
+
+### Deep First
+From one node we travel to every node or edge before moving to the next node (or edge).
+Deep first can be implemented using a queue.
